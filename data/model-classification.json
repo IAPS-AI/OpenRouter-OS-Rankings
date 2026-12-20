@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "method": "Classified by multi-agent pass over OpenRouter catalog metadata (hugging_face_id), Epoch AI benchmarked_models.csv (exact/fuzzy joins), and targeted web verification. weights: open = weights publicly downloadable as of the generated date; origin = country of the developing organization (community finetunes inherit the base-model developer country; openrouter/* stealth models classified per public reveal).",
  "sources": [
   "https://openrouter.ai/api/v1/datasets/rankings-daily",
@@ -2550,6 +2550,15 @@
    "weights": "open",
    "confidence": "low",
    "note": "Poolside Laguna family released open-weight on HF (Apache 2.0/OpenMDW); XS 2 specifically assumed covered; Poolside US-headquartered with Paris presence, low confidence on both"
+  },
+  {
+   "base": "prime-intellect/intellect-4",
+   "developer": "Prime Intellect",
+   "origin": "Unknown",
+   "origin_country": "Unknown",
+   "weights": "open",
+   "confidence": "auto",
+   "note": "auto-classified 2026-12-20: hugging_face_id PrimeIntellect/INTELLECT-4 | REVIEW: org \"prime-intellect\" not in org-origins.json"
   },
   {
    "base": "qwen/qwen-2-vl-72b-instruct",
