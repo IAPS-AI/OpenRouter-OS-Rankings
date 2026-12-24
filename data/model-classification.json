@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "method": "Classified by multi-agent pass over OpenRouter catalog metadata (hugging_face_id), Epoch AI benchmarked_models.csv (exact/fuzzy joins), and targeted web verification. weights: open = weights publicly downloadable as of the generated date; origin = country of the developing organization (community finetunes inherit the base-model developer country; openrouter/* stealth models classified per public reveal).",
  "sources": [
   "https://openrouter.ai/api/v1/datasets/rankings-daily",
@@ -1275,6 +1275,15 @@
    "weights": "closed",
    "confidence": "auto",
    "note": "auto-classified 2026-12-09: no hugging_face_id in catalog | REVIEW: org \"meta\" not in org-origins.json"
+  },
+  {
+   "base": "meta/muse-glimmer-1.5",
+   "developer": "Meta",
+   "origin": "Unknown",
+   "origin_country": "Unknown",
+   "weights": "open",
+   "confidence": "auto",
+   "note": "auto-classified 2026-12-24: hugging_face_id meta-models/Muse-Glimmer-1.5-30B | REVIEW: org \"meta\" not in org-origins.json"
   },
   {
    "base": "meta/muse-spark-1.1",
